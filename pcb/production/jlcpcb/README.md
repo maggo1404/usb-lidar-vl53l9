@@ -8,7 +8,7 @@
 
 Erzeugt am 2026-12-04 aus `pcb/USB-LiDAR-VL53L9.kicad_pcb`. Die Gerber-Dateien sind die der KiCad Fabrication
 Toolkit-Ausgabe (`../USB-LiDAR-VL53L9_gerber.zip`); seit ihrer Erzeugung wurde am Layout nur ein 3D-Modellpfad
-geändert. Die CPL stimmt Bauteil für Bauteil mit `../positions.csv` überein (Ursprung = Aux-Origin 150/100 mm).
+geändert. Die CPL stimmt bis auf J1 (siehe unten) mit `../positions.csv` überein (Ursprung = Aux-Origin 150/100 mm).
 
 ## Bestelloptionen Leiterplatte
 
@@ -35,21 +35,17 @@ geändert. Die CPL stimmt Bauteil für Bauteil mit `../positions.csv` überein (
 
 | Ref | Teil | LCSC | Lager | Hinweis |
 |---|---|---|---|---|
-| U1 | VL53L9CXV0VE/1 | C52174842 | 7 | ~90 $/Stück; reicht für höchstens 7 Boards, ggf. über „Pre-order“/Global Sourcing nachbestellen |
-| J1 | USB4106-GF-A | C55143539 | 0 | Pre-order nötig, oder Alternative mit gleichem Land Pattern (s. u.) |
+| U1 | VL53L9CXV0VE/1 | C52174842 | 7 | ~90 $/Stück bei JLCPCB; Mouser hat 564 Stück für 63 $ (52 $ ab 10) → für mehr Boards über JLCPCB Global Sourcing bzw. als beigestelltes Teil |
 | U4 | TLV73312PDBVR (TI) | C473364 | 1 | Pin-kompatible Alternative: TPTLV73312PDBVR (TECH PUBLIC, C2940627, 413 Stück) |
 | C36 | C0805C472KDRACTU (4,7 nF/1 kV) | C2171183 | 46 | reicht für Kleinserien |
 | U2 | STM32C552KEU6 | C53358590 | 71 | |
 | U3 | LSM6DSV16BXTR | C5267394 | 85 | |
 
-**Alternativen für J1 (gleiches 16-Pin-Land-Pattern: Schirmlaschen ±4,32 mm, Haltestifte ±2,89 mm):**
-
-| Teil | LCSC | Lager | Preis (1 Stk.) |
-|---|---|---|---|
-| GCT USB4105-GF-A | C3020560 | 1 684 | 1,02 $ |
-| HRO TYPE-C-31-M-12 | C165948 | 367 230 | 0,19 $ |
-
-Vor dem Tausch Gehäusemaße und Überstand an der Platinenkante mit dem Datenblatt abgleichen.
+**J1 USB-C-Buchse:** statt GCT USB4106-GF-A (bei JLCPCB nicht lieferbar) wird die HRO TYPE-C-31-M-12
+(C165948) bestückt. Der Footprint `GCT_USB4106` bleibt; Schirmlaschen (±4,32 mm), Haltestifte (±2,89 mm) und
+Signalpads passen zur HRO-Buchse. In der CPL liegt J1 auf dem Ursprung von JLCPCBs HRO-Footprint, über die
+Haltestifte ausgerichtet (1,399 mm zur Platinenmitte hin versetzt gegenüber dem KiCad-Footprint-Ursprung).
+Gehäuseüberstand an der Platinenkante mit dem HRO-Datenblatt abgleichen.
 
 **Ersetzte Herstellerteilenummern** (gleiches Bauteil, andere Bestellnummer):
 
@@ -59,9 +55,8 @@ Vor dem Tausch Gehäusemaße und Überstand an der Platinenkante mit dem Datenbl
 
 **Rotation / Lage in JLCPCBs Bestückungsvorschau:** Die Drehwinkel kommen aus KiCad (Footprint-Nullage nach IPC);
 nur U10 (SOT-23-6) hat, wie im Fabrication Toolkit, die bekannte +180°-Korrektur. Bei den Bauteilen mit
-eigenen Footprints (U1, U2, U3, U4–U8, U12–U14, J1) die Pin-1-Lage in der Vorschau von JLCPCB kontrollieren und
-dort ggf. drehen. Bei J1 liegt der Footprint-Ursprung 1,14 mm neben der Mitte der Pads; in der Vorschau
-ebenfalls kontrollieren.
+eigenen Footprints (U1, U2, U3, U4–U8, U12–U14) und bei J1 die Lage in der Vorschau von JLCPCB kontrollieren und dort ggf.
+korrigieren.
 
 ## Neu erzeugen
 

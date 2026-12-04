@@ -5745,7 +5745,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4106"
+		(property "Value" "TYPE-C-31-M-12"
 			(at 0 5.08 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5758,7 +5758,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://gct.co/download?type=PDFDrawing&name=USB4106.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C165948.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5784,7 +5784,7 @@
 				)
 			)
 		)
-		(property "Digi-Key" "2073-USB4106-GF-ACT-ND"
+		(property "Digi-Key" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5797,7 +5797,7 @@
 				)
 			)
 		)
-		(property "SKU" "USB4106-GF-A"
+		(property "SKU" "TYPE-C-31-M-12"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5810,7 +5810,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C55143539"
+		(property "LCSC" "C165948"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5823,7 +5823,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "GCT"
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
