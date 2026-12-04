@@ -255,6 +255,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "791fb560-cde9-47f7-9d0f-952a589b54d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -456,6 +469,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e261018e-bc73-4890-97dc-804784f955bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C125099"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3818448d-7f70-425c-96a1-ebfe780f3971")
 			(effects
 				(font
 					(size 1 1)
@@ -720,6 +746,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "030521fa-5c6c-44ec-9146-853167ae0187")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C53358590"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ee6e766-5608-4e4d-9f4e-aaf0753fb107")
 			(effects
 				(font
 					(size 1 1)
@@ -1656,6 +1695,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C130176"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "771610b2-49f7-4657-9314-f32d3a4f0b4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 90)
 			(unlocked yes)
@@ -1964,6 +2016,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C277476"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ff221d1-fe90-46ad-b682-b23e27f82021")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -2165,6 +2230,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "383740f7-dad9-4c2e-91b0-6144c1ec9129")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C109461"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0be742c5-90e5-481a-9d07-6d379f2cc44c")
 			(effects
 				(font
 					(size 1 1)
@@ -2380,6 +2458,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C106214"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f087ae2c-8e27-43c9-93b5-7e5082a6fc2a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -2568,6 +2659,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cf2d53cb-aecf-4cf4-be5e-6fdf91f50739")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C114662"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "987ab4ab-30d2-402b-8644-53a421659633")
 			(effects
 				(font
 					(size 1 1)
@@ -2788,6 +2892,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c7c61549-9977-428e-bb5c-0464aa549a20")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C129740"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eadbbbb5-a4db-44c3-a349-845076702fc6")
 			(effects
 				(font
 					(size 1 1)
@@ -3209,6 +3326,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C106214"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b11ff9de-7c17-40fe-bf77-fe769eb2c2fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -3417,6 +3547,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C277476"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b5a768e-9157-4d92-9907-5562c8fcbe40")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -3618,6 +3761,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d7f522e4-1222-43be-976d-3864af8227dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C391306"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5491502-b741-4996-aaf4-bf783c400637")
 			(effects
 				(font
 					(size 1 1)
@@ -3835,6 +3991,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C106214"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daa87406-05eb-4e2e-92a6-13582d607553")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -4043,6 +4212,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C109453"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6dcf9362-6105-436c-a631-f49982ce6cc2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
@@ -4244,6 +4426,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cd8d0f46-041e-475d-9b51-ec5cd9b9ceb4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C108079"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09147791-84e2-4247-aa02-dfe6a451c3f0")
 			(effects
 				(font
 					(size 1 1)
@@ -4625,6 +4820,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2828265"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1e5eae2-7980-4a03-8c83-4c9fb91c4ecf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 0)
 			(unlocked yes)
@@ -4933,6 +5141,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C105588"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e72c7a7-d61c-4e48-b7a1-c289e08d652d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -5134,6 +5355,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "71184095-6126-4f9b-a786-b9fb36b22968")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C106213"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "000f377e-1373-4f2e-ba61-292d236c3397")
 			(effects
 				(font
 					(size 1 1)
@@ -5349,6 +5583,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C106245"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06abaa37-00b2-4c4e-9d12-b498ae21fa75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
@@ -5556,6 +5803,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "324fa19f-d3eb-4242-be8d-0df40c2c227a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C55143539"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26f543ca-8d50-42b7-9ade-6fc7850f05fb")
 			(effects
 				(font
 					(size 1 1)
@@ -6322,6 +6582,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C106214"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa5804e0-d8a8-44cb-bb6d-10ce0a142e28")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -6523,6 +6796,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e8d06773-5024-4531-953e-851888f6aabf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C106214"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5679b638-04d3-48fa-a117-d6ca6f81d724")
 			(effects
 				(font
 					(size 1 1)
@@ -6738,6 +7024,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C277476"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8288105-5722-4fa1-985d-1e4fdfd84b34")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
@@ -6943,6 +7242,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "63268f54-dd0e-40ae-938d-3c6a5233118d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C1973289"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1160b9d8-41d3-456f-a877-8bcf7fe31ada")
 			(effects
 				(font
 					(size 1 1)
@@ -7293,6 +7605,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C882824"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68630d98-9795-4d3d-aaac-1727a4558317")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 0 0 270)
 			(unlocked yes)
@@ -7601,6 +7926,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C106245"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d149247-f3a0-40fb-a00b-f60244f647de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -7802,6 +8140,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9aae58e9-4935-4d9d-b291-402ca2bbb6d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff9b5beb-6b70-4fcb-afd7-cfcb644ce339")
 			(effects
 				(font
 					(size 1 1)
@@ -8265,6 +8616,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1460849a-aacd-465a-b8fa-b11d677126dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -8466,6 +8830,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b02bd32e-fbd6-4a4f-af47-f8e9e81c8ca1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C160982"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe4324e8-b4e9-4b04-818c-9a5cac4dc0a6")
 			(effects
 				(font
 					(size 1 1)
@@ -8681,6 +9058,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2171183"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d49602d0-d7c5-4c07-847c-0e66922725aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "KEMET"
 			(at 0 0 90)
 			(unlocked yes)
@@ -8889,6 +9279,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C109453"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "181f274b-9cd2-4aec-aa08-77094dcd12c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -9077,6 +9480,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1f1d697a-00e9-4a6e-b3ca-f000cd45340a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C114662"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "baf4bf04-e96a-462d-9891-0da9723d5e2d")
 			(effects
 				(font
 					(size 1 1)
@@ -9305,6 +9721,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C105588"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "626b8b3c-d2c0-4f3b-9575-f50448dcf8e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -9513,6 +9942,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 0 0 45)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "457732e9-2891-4cb5-9fee-41f9642deb60")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 45)
 			(unlocked yes)
@@ -9695,6 +10137,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8362b835-f775-4331-8bcc-b288bb834869")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C52174842"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b78b23f-b5d0-4d5f-a97d-5145977beb1e")
 			(effects
 				(font
 					(size 1 1)
@@ -10783,6 +11238,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f568d31e-74b1-4f53-877b-5e30861b6cb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -10984,6 +11452,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "13a64ff6-f111-4d6c-90fd-e4f9c172c847")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C108079"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9adab355-16c2-49b8-b6ff-3277ca9b1f8a")
 			(effects
 				(font
 					(size 1 1)
@@ -11360,6 +11841,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C125094"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1640441a-a81f-43be-8f26-8cb7a095f48e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "Lite-On Inc."
 			(at 0 0 0)
 			(unlocked yes)
@@ -11612,6 +12106,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3dbc9967-a7e6-4436-8b91-c8ddb579e02d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C277476"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b208ad9f-73c4-4740-bcb5-4c34d8e85c38")
 			(effects
 				(font
 					(size 1 1)
@@ -12145,6 +12652,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C105578"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b58339c-6569-418c-990c-2ef80899a273")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -12351,6 +12871,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "cbbc6070-835f-4e9b-9e3f-021b6a3d33ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0c8403f2-55ac-487f-ab07-9feb1b166c20")
 			(effects
 				(font
 					(size 1 1)
@@ -12575,6 +13109,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C106214"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1d4fa8ba-00ce-40c9-9f5a-3f8cea8ee3e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
@@ -12783,6 +13331,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "66f085a1-6141-4b7c-b522-3b48cd7d1cb0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C106214"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ce6d2aa4-cc9b-4bb9-989f-4cefd52ff3e3")
 			(effects
 				(font
 					(size 1 1)
@@ -13007,6 +13569,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C22548"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b82684fb-1d31-4b97-aea6-51aba89707db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -13215,6 +13791,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2869be24-04a2-46f1-b12b-aad8ea733b41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "81ee3e90-3713-4b59-8953-0fc25164e1bf")
 			(effects
 				(font
 					(size 1 1)
@@ -13439,6 +14029,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a7b2f1a3-ad5a-4884-86e7-0faaec980a74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -13647,6 +14251,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6bd03f4d-1f82-47dd-b527-d3cc946b7c3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C108079"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b5caee26-a124-49f1-b6bd-cc33def78913")
 			(effects
 				(font
 					(size 1 1)
@@ -13871,6 +14489,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C22548"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6f88363d-19ce-4cfd-8817-6a26c3ea7ade")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
@@ -14079,6 +14711,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "48f0c3d3-a0eb-49d4-83d8-8be76567d014")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C108079"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "68fc3b35-6872-4c81-85ed-75e88fbb33bf")
 			(effects
 				(font
 					(size 1 1)
@@ -14303,6 +14949,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ae9cae7f-44b0-404e-8a96-16c55ce5fd52")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
@@ -14511,6 +15171,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6550b39e-71f6-42ad-84a5-63d4a7a42c66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C106214"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b2d76643-6a33-49ad-9704-5d7a4b29c0b1")
 			(effects
 				(font
 					(size 1 1)
@@ -14735,6 +15409,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b1ed937c-05fd-4cf4-9a1b-5ef9877220e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -14948,6 +15636,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "15fee88b-2c7b-4792-90d2-972f7d388941")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2677392"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3f0de997-8f53-448e-aa36-e5b92f04fd22")
 			(effects
 				(font
 					(size 1 1)
@@ -15294,6 +15996,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C168855"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d09ee12e-0efe-4fd5-b7b7-d2358b8a0523")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "Diodes Incorporated"
 			(at 0 0 180)
 			(unlocked yes)
@@ -15615,6 +16331,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C277476"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b4531bf3-19e6-4004-8cc5-f5583fdf38c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -15828,6 +16558,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c7199d82-1b27-44a6-8372-96947e491d2c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C473364"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "534df562-51f3-4cff-8b73-ed244a9abf25")
 			(effects
 				(font
 					(size 1 1)
@@ -16149,6 +16893,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6e380084-8e6b-48b0-b3a8-19bce0f24dd7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C5267394"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f78d505b-87b4-4835-b72b-15ce3012f9c5")
 			(effects
 				(font
 					(size 1 1)
@@ -16692,6 +17450,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2835577a-754f-42a6-9ea6-870deda2aaba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -16905,6 +17677,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "970e7067-60e6-4cd6-aec8-6ddea139aa6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C964636"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9180890e-d0ba-4d46-a62a-f2cc3122cbd9")
 			(effects
 				(font
 					(size 1 1)
@@ -17288,6 +18074,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C168855"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "76ee5d43-d76d-41e8-a604-5d2afbf3d3ec")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "Diodes Incorporated"
 			(at 0 0 0)
 			(unlocked yes)
@@ -17609,6 +18409,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e8b07780-7e3b-48e1-8c51-d88082371314")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -17817,6 +18631,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a3fc098d-7e21-4639-8630-d0a4bd31d2f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C108079"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "93835e29-a71a-4c49-bf6c-13475dbe7971")
 			(effects
 				(font
 					(size 1 1)
@@ -18041,6 +18869,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "19d48fce-1b22-4f83-907f-9ceeb612991c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -18257,6 +19099,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C107701"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6777a2d7-d11c-4688-b635-3344c0217e4c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -18465,6 +19321,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "41a18c34-7c12-4a64-8895-bd177dd8f794")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C98220"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "15113171-a800-4b63-8739-888650520b73")
 			(effects
 				(font
 					(size 1 1)
@@ -18691,6 +19561,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "49dd86ed-312d-420d-b6ad-65811cdc49c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -18907,6 +19791,20 @@
 				(justify mirror)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0e4fc450-7e7a-4a9d-b32c-180a210699bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
@@ -19101,6 +19999,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "31c1b90d-0258-4ad2-b696-7fd9560f0f6a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C105574"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "22876273-cd3e-484b-98be-7fd60dbc18e5")
 			(effects
 				(font
 					(size 1 1)

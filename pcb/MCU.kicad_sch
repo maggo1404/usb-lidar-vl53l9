@@ -5902,6 +5902,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 187.96 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 187.96 144.78 0)
 			(hide yes)
@@ -6282,6 +6293,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C277476"
+			(at 38.1 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 38.1 105.41 0)
 			(hide yes)
@@ -6585,6 +6607,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C106213"
+			(at 124.46 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 124.46 95.25 0)
 			(hide yes)
@@ -6776,6 +6809,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 237.49 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 237.49 38.1 0)
 			(hide yes)
@@ -6879,6 +6923,17 @@
 			)
 		)
 		(property "SKU" "RC0603FR-0710KL"
+			(at 139.7 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
 			(at 139.7 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7158,6 +7213,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C106245"
+			(at 35.56 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 35.56 74.93 0)
 			(hide yes)
@@ -7262,6 +7328,17 @@
 			)
 		)
 		(property "SKU" "CC0603KRX7R7BB104"
+			(at 74.93 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C108079"
 			(at 74.93 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7771,6 +7848,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C277476"
+			(at 250.19 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 250.19 38.1 0)
 			(hide yes)
@@ -7874,6 +7962,17 @@
 			)
 		)
 		(property "SKU" "USB4106-GF-A"
+			(at 188.468 93.726 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C55143539"
 			(at 188.468 93.726 0)
 			(hide yes)
 			(show_name no)
@@ -8021,6 +8120,17 @@
 			)
 		)
 		(property "SKU" "CC0603KRX7R7BB104"
+			(at 62.23 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C108079"
 			(at 62.23 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8335,6 +8445,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C125099"
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Lite-On Inc."
 			(at 142.24 96.52 0)
 			(hide yes)
@@ -8519,6 +8640,17 @@
 			)
 		)
 		(property "SKU" "USBLC6-2SC6"
+			(at 233.68 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
 			(at 233.68 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8835,6 +8967,17 @@
 			)
 		)
 		(property "SKU" "RC0603FR-07100RL"
+			(at 142.24 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C105588"
 			(at 142.24 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9225,6 +9368,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 215.9 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 215.9 76.2 0)
 			(hide yes)
@@ -9327,6 +9481,17 @@
 			)
 		)
 		(property "SKU" "RC0603FR-0710KL"
+			(at 69.85 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
 			(at 69.85 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9442,6 +9607,17 @@
 			)
 		)
 		(property "SKU" "STM32C552KEU6"
+			(at 102.87 107.696 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C53358590"
 			(at 102.87 107.696 0)
 			(hide yes)
 			(show_name no)
@@ -9659,6 +9835,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 49.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 49.53 105.41 0)
 			(hide yes)
@@ -9762,6 +9949,17 @@
 			)
 		)
 		(property "SKU" "BLM18KG102SN1D"
+			(at 227.33 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C160982"
 			(at 227.33 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9896,6 +10094,17 @@
 			)
 		)
 		(property "SKU" "TSX-3225 16.0000MF09Z-AC0"
+			(at 43.18 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C129740"
 			(at 43.18 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10229,6 +10438,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2171183"
+			(at 184.15 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "KEMET"
 			(at 184.15 92.71 0)
 			(hide yes)
@@ -10333,6 +10553,17 @@
 			)
 		)
 		(property "SKU" "RC0603FR-075K1L"
+			(at 208.28 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C105580"
 			(at 208.28 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10877,6 +11108,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C106245"
+			(at 50.8 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 50.8 74.93 0)
 			(hide yes)
@@ -11058,6 +11300,17 @@
 			)
 		)
 		(property "SKU" "DF2B7AE,H3F"
+			(at 217.17 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1973289"
 			(at 217.17 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11324,6 +11577,17 @@
 			)
 		)
 		(property "SKU" "RC0603FR-131ML"
+			(at 184.15 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C105578"
 			(at 184.15 87.63 0)
 			(hide yes)
 			(show_name no)

@@ -1263,6 +1263,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C106214"
+			(at 185.42 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 185.42 78.74 0)
 			(hide yes)
@@ -1608,6 +1619,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C108079"
+			(at 172.72 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "YAGEO"
 			(at 172.72 78.74 0)
 			(hide yes)
@@ -1710,6 +1732,17 @@
 			)
 		)
 		(property "SKU" "LSM6DSV16BXTR"
+			(at 133.35 115.062 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5267394"
 			(at 133.35 115.062 0)
 			(hide yes)
 			(show_name no)
@@ -2014,6 +2047,17 @@
 			)
 		)
 		(property "SKU" "CC0603KRX7R7BB104"
+			(at 160.02 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C108079"
 			(at 160.02 78.74 0)
 			(hide yes)
 			(show_name no)

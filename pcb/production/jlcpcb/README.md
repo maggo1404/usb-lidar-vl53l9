@@ -36,11 +36,20 @@ geändert. Die CPL stimmt Bauteil für Bauteil mit `../positions.csv` überein (
 | Ref | Teil | LCSC | Lager | Hinweis |
 |---|---|---|---|---|
 | U1 | VL53L9CXV0VE/1 | C52174842 | 7 | ~90 $/Stück; reicht für höchstens 7 Boards, ggf. über „Pre-order“/Global Sourcing nachbestellen |
-| J1 | USB4106-GF-A | C55143539 | 0 | Pre-order bzw. Global Sourcing bei JLCPCB nötig |
+| J1 | USB4106-GF-A | C55143539 | 0 | Pre-order nötig, oder Alternative mit gleichem Land Pattern (s. u.) |
 | U4 | TLV73312PDBVR (TI) | C473364 | 1 | Pin-kompatible Alternative: TPTLV73312PDBVR (TECH PUBLIC, C2940627, 413 Stück) |
 | C36 | C0805C472KDRACTU (4,7 nF/1 kV) | C2171183 | 46 | reicht für Kleinserien |
 | U2 | STM32C552KEU6 | C53358590 | 71 | |
 | U3 | LSM6DSV16BXTR | C5267394 | 85 | |
+
+**Alternativen für J1 (gleiches 16-Pin-Land-Pattern: Schirmlaschen ±4,32 mm, Haltestifte ±2,89 mm):**
+
+| Teil | LCSC | Lager | Preis (1 Stk.) |
+|---|---|---|---|
+| GCT USB4105-GF-A | C3020560 | 1 684 | 1,02 $ |
+| HRO TYPE-C-31-M-12 | C165948 | 367 230 | 0,19 $ |
+
+Vor dem Tausch Gehäusemaße und Überstand an der Platinenkante mit dem Datenblatt abgleichen.
 
 **Ersetzte Herstellerteilenummern** (gleiches Bauteil, andere Bestellnummer):
 
@@ -56,5 +65,5 @@ ebenfalls kontrollieren.
 
 ## Neu erzeugen
 
-Die LCSC-Nummern sind noch nicht in den Schaltplan-Symbolen eingetragen. Damit das Fabrication Toolkit sie direkt
-ausgibt, in KiCad jedem Symbol ein Feld `LCSC` mit der Nummer aus der BOM-Datei hinzufügen.
+Jedes bestückte Symbol im Schaltplan und jeder Footprint im PCB hat ein Feld `LCSC` mit der Nummer aus dieser BOM.
+Das KiCad Fabrication Toolkit übernimmt es beim nächsten Export automatisch in die Spalte „LCSC Part #“.
